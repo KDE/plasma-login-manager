@@ -221,7 +221,7 @@ ActionReply PlasmaLoginAuthHelper::sync(const QVariantMap &args)
             // Don't create config for any file we weren't given - and remove any
             // existing config as it does not exist in the user's config folder
             if (!args.keys().contains(name)) {
-                QFile(homeDir + QStringLiteral("/.config/")).remove();
+                QFile::remove(homeDir + QStringLiteral("/.config/") + name);
                 return;
             }
 
