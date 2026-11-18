@@ -18,11 +18,11 @@
 
 #include <QDebug>
 #include <QDir>
+#include <QRandomGenerator>
 #include <QScopeGuard>
 #include <QStringView>
 #include <X11/Xauth.h>
 #include <limits.h>
-#include <random>
 #include <sys/stat.h>
 #include <sys/types.h>
 #include <unistd.h>
@@ -30,12 +30,21 @@
 #include "Constants.h"
 #include "XAuth.h"
 
+constexpr auto cookieSize = 128 / CHAR_BIT;
+constexpr auto cookieValuesPerByte = 1 << CHAR_BIT;
+
 namespace PLASMALOGIN
 {
 
 XAuth::XAuth()
+    : m_authDir(QStringLiteral(RUNTIME_DIR))
+    , m_cookie(cookieSize, Qt::Uninitialized)
 {
-    m_authDir = QStringLiteral(RUNTIME_DIR);
+    // Xsecurity(7): "MIT-MAGIC-COOKIE-1 This system uses 128 bits of data".
+    // Each byte can hold a full range of 256 values.
+    std::ranges::generate(m_cookie, [] {
+        return QRandomGenerator::system()->bounded(cookieValuesPerByte);
+    });
 }
 
 QString XAuth::authDirectory() const
@@ -81,19 +90,6 @@ void XAuth::setup()
     }
 
     qDebug() << "Xauthority path:" << authPath();
-
-    // Generate cookie
-    std::random_device rd;
-    std::mt19937 gen(rd());
-    std::uniform_int_distribution<> dis(0, 0xFF);
-
-    m_cookie.truncate(0);
-    m_cookie.reserve(16);
-
-    // Create a random hexadecimal number
-    for (int i = 0; i < 16; i++) {
-        m_cookie.append(dis(gen));
-    }
 }
 
 bool XAuth::addCookie(const QString &display)
