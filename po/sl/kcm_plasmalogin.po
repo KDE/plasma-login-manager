@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-11-30 20:43+0100\n"
+"PO-Revision-Date: 2026-12-01 12:18+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -160,7 +160,7 @@ msgstr "Samodejna prijava z določenim uporabnikom in sejo"
 #: ui/main.qml:149
 #, kde-format
 msgid "Select a user for automatic log in"
-msgstr "Izberite uporabnika za samodejno prijavo."
+msgstr "Izberite uporabnika za samodejno prijavo"
 
 #: ui/main.qml:161
 #, kde-format
@@ -173,7 +173,7 @@ msgstr "s sejo:"
 #: ui/main.qml:183
 #, kde-format
 msgid "Select a session for automatic log in"
-msgstr "Izberite sejo za samodejno prijavo."
+msgstr "Izberite sejo za samodejno prijavo"
 
 #: ui/main.qml:195
 #, kde-kuit-format
@@ -220,7 +220,7 @@ msgstr "Zadnje prijavljeni uporabnik"
 #: ui/main.qml:295
 #, kde-format
 msgid "Select the default user to be shown at the login screen"
-msgstr "Izberite privzetega uporabnika, ki bo prikazan na zaslonu za prijavo."
+msgstr "Izberite privzetega uporabnika, ki bo prikazan na zaslonu za prijavo"
 
 #: ui/main.qml:303
 #, kde-format
@@ -236,7 +236,7 @@ msgstr "Zadnja prijavljena seja"
 #: ui/main.qml:369
 #, kde-format
 msgid "Select the default session to be shown at the login screen"
-msgstr "Izberite privzeto sejo, ki naj bo prikazana na zaslonu za prijavo."
+msgstr "Izberite privzeto sejo, ki naj bo prikazana na zaslonu za prijavo"
 
 #~ msgid "Apply Plasma Settings+//3//f/9-"
 #~ msgstr "Uporabi nastavitve Plasma+//3//f/9-"

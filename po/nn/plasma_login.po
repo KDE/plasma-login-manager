@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-17 01:10+0000\n"
+"POT-Creation-Date: 2026-12-02 01:09+0000\n"
 "PO-Revision-Date: 2026-11-15 09:28+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -89,17 +89,17 @@ msgctxt "Button to change keyboard layout"
 msgid "Switch layout"
 msgstr "Byt utforming"
 
-#: qml/Login.qml:88
+#: qml/Login.qml:89
 #, kde-format
 msgid "Username"
 msgstr "Brukarnamn"
 
-#: qml/Login.qml:105
+#: qml/Login.qml:106
 #, kde-format
 msgid "Password"
 msgstr "Passord"
 
-#: qml/Login.qml:145 qml/Login.qml:151
+#: qml/Login.qml:146 qml/Login.qml:152
 #, kde-format
 msgid "Log In"
 msgstr "Logg inn"
