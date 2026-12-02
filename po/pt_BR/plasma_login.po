@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-01 18:40+0000\n"
 "PO-Revision-Date: 2025-12-01 08:23-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -61,17 +61,17 @@ msgctxt "Button to change keyboard layout"
 msgid "Switch layout"
 msgstr "Trocar layout"
 
-#: qml/Login.qml:88
+#: qml/Login.qml:89
 #, kde-format
 msgid "Username"
 msgstr "Nome de usuário"
 
-#: qml/Login.qml:105
+#: qml/Login.qml:106
 #, kde-format
 msgid "Password"
 msgstr "Senha"
 
-#: qml/Login.qml:145 qml/Login.qml:151
+#: qml/Login.qml:146 qml/Login.qml:152
 #, kde-format
 msgid "Log In"
 msgstr "Entrar"
