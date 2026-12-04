@@ -56,3 +56,18 @@ sudo systemctl enable plasmalogin
 ### Configuration
 
 The Plasma Login frontend is configured by users through `/etc/plasmalogin.conf`, which overrides distro-provided defaults at `/usr/lib/plasmalogin/defaults.conf`. In managed scenarios, the latter file can be modified to set a default wallpaper or login session, with the settings module disabled via Kiosk.
+
+### Testing the greeter
+
+During development you can preview the greeter directly in your normal session —
+no display manager or reboot required — by running it in test mode:
+
+```bash
+plasma-login-greeter --test
+```
+
+> [!note] Test mode behaviour
+> The real authentication backend is replaced by a mock, so no connection to the
+> daemon is made and no real login happens. Typing the password `mypassword` for
+> any user simulates a successful login, after which the greeter quits; any
+> other password simulates a failed one.
