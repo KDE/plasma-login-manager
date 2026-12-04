@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the plasma-login-manager package.
-# SPDX-FileCopyrightText: 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-09-23 18:50+0400\n"
+"PO-Revision-Date: 2026-12-03 09:10+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: kcm.cpp:83
 msgid ""
@@ -91,14 +91,7 @@ msgstr ""
 "سيؤدي هذا إلى جعل شاشة ولوج بلازما تعكس تخصيصاتك لإعدادات البلازما التالية:"
 
 #: ui/main.qml:66
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<para><list><item>Language and locale settings</item><item>Keyboard "
-#| "layouts</item><item>Screen arrangement, scale, and orientation settings</"
-#| "item><item>NumLock preference</item><item>Font and font rendering "
-#| "settings</item><item>Color scheme</item><item>Cursor theme and size</"
-#| "item><item>Plasma theme</item></list></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<para><list><item>Language and locale settings</item><item>Keyboard layouts</"
@@ -109,7 +102,8 @@ msgid ""
 "item><item>Plasma theme</item></list></para>"
 msgstr ""
 "<para><list><item>إعدادات اللغة والإعدادات المحلية</item><item>تخطيطات لوحة "
-"المفاتيح</item><item>إعدادات ترتيب الشاشة ومقياسها واتجاهها</"
+"المفاتيح</item><item>إعدادات ترتيب الشاشة ومقياسها واتجاهها</item> "
+"<item>إعدادات الضوء الليلي والموقع التقريبي المستخدم في جدوله الزمني</"
 "item><item>تفضيلات قفل الأرقام</item><item>إعدادات الخطوط وعرضها</"
 "item><item>مخطط الألوان</item><item>سمة المؤشر وحجمه</item><item>سمة بلازما</"
 "item></list></para>"
