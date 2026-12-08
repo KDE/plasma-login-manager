@@ -47,6 +47,7 @@
         "Description[tr]": "Oturum açma yöneticisini yapılandırın",
         "Description[ug]": "تىزىمغا كىرىشنى باشقۇرغۇچنى سەپلەيدۇ",
         "Description[uk]": "Налаштування керування входом до системи",
+        "Description[uz]": "Kiriş menejerini sozlaş",
         "Description[zh_CN]": "配置登录管理器",
         "Description[zh_TW]": "設定登入管理器",
         "Icon": "preferences-system-login",
@@ -97,6 +98,7 @@
         "Name[tr]": "Oturum Açma Ekranı",
         "Name[ug]": "تىزىمغا كىرىش ئېكرانى",
         "Name[uk]": "Вікно входу",
+        "Name[uz]": "Tizimga kiriş ekrani",
         "Name[zh_CN]": "登录屏幕",
         "Name[zh_TW]": "登入畫面"
     },
@@ -142,6 +144,7 @@
     "X-KDE-Keywords[tr]": "görüntü yöneticisi,ekran yöneticisi,temalar,oturum açma teması,oturum açma ekranı,oturum açma ekranı teması,oturum açma görseli,oturum açma görünümü,kimlik doğrulama ekranı,oturum,varsayılan oturum,varsayılan oturum,saptanmış oturum,kullanıcı uid,farklı oturum aç,başkası olarak oturum aç",
     "X-KDE-Keywords[ug]": "display manager,themes,login theme,login screen,login skin,login visual,login look,authentication screen,session,default session,default user,user uid,login as, authenticate asr,كۆرسەتكۈچ باشقۇرغۇچ,ئۆرنەك,تىزىمغا كىرىش ئېكرانى,قىياپەت,كىملىك دەلىللەش,ئىشلەتكۈچى كىملىكى,ئىشلەتكۈچى",
     "X-KDE-Keywords[uk]": "display manager,themes,login theme,login screen,login skin,login visual,login look,authentication screen,session,default session,default user,user uid,login as,authenticate as,керування дисплеєм,теми,тема входу,екран входу,оболонка входу,візуалізація входу,вигляд входу,вікно розпізнавання,сеанс,типовий сеанс,типовий користувач,ідентифікатор користувача,вхід від імені,розпізнавання",
+    "X-KDE-Keywords[uz]": "kiriş menejeri,mavzular,kiriş ekrani,kiriş mavzusi,autentifikatsiya ekrani,seans,standart seans,standart foydalanuvçi,kiriş",
     "X-KDE-Keywords[zh_CN]": "display manager,themes,login theme,login screen,login skin,login visual,login look,authentication screen,session,default session,default user,user uid,login as,authenticate as,xianshiguanliqi,zhuti,denglu,dengluzhuti,denglupingmu,dengluhuamian,denglujiemian,denglupifu,denglushijuexiaoguo,dengluwaiguan,zhuxiao,jinru,shenfenyanzhengpingmu,huihua,huihualeixing,morenhuihua,morenyonghu,yonghu UID,denglushenfen,renzhengshenfen,显示管理器,主题,登录,登录主题,登录屏幕,登录画面,登录界面,登录皮肤,登录视觉效果,登录外观,身份验证屏幕,会话,会话类型,默认会话,默认用户,用户 UID,登录身份,认证身份",
     "X-KDE-Keywords[zh_TW]": "顯示管理器,登入畫面,主題,登入主題,登入視覺,登入外觀,登入畫面外觀,認證畫面,工作階段,作業階段,預設作業階段,預設工作階段,使用者 UID,預設使用者,登入為,認證為",
     "X-KDE-System-Settings-Parent-Category": "security-privacy",
