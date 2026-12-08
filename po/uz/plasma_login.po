@@ -1,0 +1,157 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_login\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../settings/models/sessionmodel.cpp:78
+#, kde-format
+msgctxt ""
+"@item:inmenu %1 is the localised name of a desktop session, %2 is the index "
+"of the session"
+msgid "%1 (X11) (%2)"
+msgstr "%1 (X11) (%2)"
+
+#: ../settings/models/sessionmodel.cpp:83
+#, kde-format
+msgctxt ""
+"@item:inmenu %1 is the localised name of a desktop session, %2 is the index "
+"of the session"
+msgid "%1 (Wayland) (%2)"
+msgstr "%1 (Wayland) (%2)"
+
+#: ../settings/models/sessionmodel.cpp:90
+#, kde-format
+msgctxt "@item:inmenu %1 is the localised name of a desktop session"
+msgid "%1 (X11)"
+msgstr "%1 (X11)"
+
+#: ../settings/models/sessionmodel.cpp:92
+#, kde-format
+msgctxt "@item:inmenu %1 is the localised name of a desktop session"
+msgid "%1 (Wayland)"
+msgstr "%1 (Wayland)"
+
+#: ../settings/models/sessionmodel.cpp:95
+#, kde-format
+msgctxt ""
+"@item:inmenu %1 is the localised name of a desktop session, %2 is the index "
+"of the session"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: /home/scripty/prod/git-unstable-kf6/plasma-login-manager/tmp_po/../src/failure/src/main.rs:29
+msgid ""
+"Plasma Login failed to start.\n"
+"This usually indicates a severe problem with your system.\n"
+"You can try restarting by pressing the power button to shut down.\n"
+"\n"
+"You can get additional support from your distribution."
+msgstr ""
+"Plasma Login işga tuşmadi.\n"
+"Bu odatda tizimingizda jiddiy muammo borligini bildiradi.\n"
+"Öçiriş uçun quvvat tugmasini bosib qayta işga tuşirişga urinib körişingiz "
+"mumkin.\n"
+"\n"
+"Qöşimça yordamni distributivingizdan olişingiz mumkin."
+
+#: /home/scripty/prod/git-unstable-kf6/plasma-login-manager/tmp_po/../src/failure/src/main.rs:37
+msgid ""
+"Plasma Login failed to start.\n"
+"This usually indicates a severe problem with your system.\n"
+"You can try restarting by pressing the power button to shut down.\n"
+"\n"
+"Get additional support at: {support_url}"
+msgstr ""
+"Plasma Login işga tuşmadi.\n"
+"Bu odatda tizimingizda jiddiy muammo borligini bildiradi.\n"
+"Öçiriş uçun quvvat tugmasini bosib qayta işga tuşirişga urinib körişingiz "
+"mumkin.\n"
+"\n"
+"Qöşimça yordam: {support_url}"
+
+#: qml/KeyboardButton.qml:15
+#, kde-format
+msgctxt "Button to change keyboard layout"
+msgid "Switch layout"
+msgstr "Terilmani almaştiriş"
+
+#: qml/Login.qml:89
+#, kde-format
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#: qml/Login.qml:106
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#: qml/Login.qml:146 qml/Login.qml:152
+#, kde-format
+msgid "Log In"
+msgstr "Kiriş"
+
+#: qml/Main.qml:176 qml/Main.qml:300
+#, kde-format
+msgid "Caps Lock is on"
+msgstr "Caps Lock yoqilgan"
+
+#: qml/Main.qml:188 qml/Main.qml:327
+#, kde-format
+msgctxt "Suspend to disk"
+msgid "Hibernate"
+msgstr "Gibernatsiya"
+
+#: qml/Main.qml:197 qml/Main.qml:336
+#, kde-format
+msgctxt "Suspend to RAM"
+msgid "Sleep"
+msgstr "Kutiş rejimi"
+
+#: qml/Main.qml:206 qml/Main.qml:345
+#, kde-format
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: qml/Main.qml:212 qml/Main.qml:351
+#, kde-format
+msgid "Shut Down"
+msgstr "Tizimni öçiriş"
+
+#: qml/Main.qml:218
+#, kde-format
+msgctxt "For switching to a username and password prompt"
+msgid "Other…"
+msgstr "Boşqa…"
+
+#: qml/Main.qml:316
+#, kde-format
+msgid "Type in Username and Password"
+msgstr "Foydalanuvçi nomi va parolni kiriting"
+
+#: qml/Main.qml:357
+#, kde-format
+msgid "List Users"
+msgstr "Foydalanuvçilar röyxati"
+
+#: qml/Main.qml:391
+#, kde-format
+msgid "Login Failed"
+msgstr "Kiriş muvaffaqiyatsiz böldi"
+
+#: qml/SessionButton.qml:23
+#, kde-format
+msgid "Desktop Session: %1"
+msgstr "Iş stoli seansi: %1"
