@@ -44,6 +44,7 @@ find_package(LayerShellQt ${PROJECT_DEP_VERSION} REQUIRED)
 find_package(LibKWorkspace ${PROJECT_DEP_VERSION} REQUIRED)
 find_package(LibKLookAndFeel ${PROJECT_DEP_VERSION} REQUIRED)
 find_package(KF6Screen ${PROJECT_DEP_VERSION} REQUIRED)
+find_package(PolkitQt6-1 REQUIRED)
 
 # PAM
 find_package(PAM REQUIRED)
@@ -78,6 +79,7 @@ set(PAM_CONFIG_DIR "${CMAKE_INSTALL_PREFIX}/lib/pam.d" CACHE PATH "Install direc
 # Set constants
 set(DATA_INSTALL_DIR            "${CMAKE_INSTALL_FULL_DATADIR}/plasmalogin"                CACHE PATH      "System application data install directory")
 set(DBUS_CONFIG_DIR             "${CMAKE_INSTALL_FULL_DATADIR}/dbus-1/system.d"       CACHE PATH      "DBus config files directory")
+set(POLKIT_ACTION_DIR           "${CMAKE_INSTALL_FULL_DATADIR}/polkit-1/actions"     CACHE PATH      "Polkit action files directory")
 set(STATE_DIR                   "${CMAKE_INSTALL_FULL_LOCALSTATEDIR}/lib/plasmalogin"      CACHE PATH      "State directory")
 set(RUNTIME_DIR                 "${RUNTIME_DIR_DEFAULT}"                            CACHE PATH      "Runtime data storage directory")
 

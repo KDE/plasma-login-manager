@@ -5,6 +5,11 @@ install(FILES
 )
 
 install(FILES
+    "org.kde.plasmalogin.policy"
+    DESTINATION "${POLKIT_ACTION_DIR}"
+)
+
+install(FILES
     "scripts/Xsession"
     "scripts/Xsetup"
     "scripts/Xstop"

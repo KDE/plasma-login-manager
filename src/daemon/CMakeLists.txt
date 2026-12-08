@@ -50,6 +50,7 @@ target_link_libraries(plasmalogin
                       KF6::CoreAddons
                       KF6::ConfigCore
                       KF6::ConfigGui
+                      PolkitQt6-1::Core
                       PkgConfig::LIBSYSTEMD)
 
 install(TARGETS plasmalogin DESTINATION "${CMAKE_INSTALL_BINDIR}")

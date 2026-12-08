@@ -19,6 +19,7 @@
 
 #include <QObject>
 
+#include <QDBusContext>
 #include <QDBusObjectPath>
 #include <QList>
 
@@ -64,7 +65,7 @@ private:
 /***************************************************************************
  * org.freedesktop.DisplayManager.Seat
  **************************************************************************/
-class DisplayManagerSeat : public QObject
+class DisplayManagerSeat : public QObject, protected QDBusContext
 {
     Q_OBJECT
     Q_DISABLE_COPY(DisplayManagerSeat)

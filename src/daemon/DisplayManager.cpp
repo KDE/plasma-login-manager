@@ -22,10 +22,35 @@
 #include "displaymanageradaptor.h"
 #include "seatadaptor.h"
 
+#include <QDBusMessage>
+
+#include <PolkitQt1/Authority>
+#include <PolkitQt1/Subject>
+
 const QString DISPLAYMANAGER_SERVICE = QStringLiteral("org.freedesktop.DisplayManager");
 const QString DISPLAYMANAGER_PATH = QStringLiteral("/org/freedesktop/DisplayManager");
 const QString DISPLAYMANAGER_SEAT_PATH = QStringLiteral("/org/freedesktop/DisplayManager/Seat");
 const QString DISPLAYMANAGER_SESSION_PATH = QStringLiteral("/org/freedesktop/DisplayManager/Session");
+
+namespace
+{
+// Asks polkit whether the sender of the D-Bus message may perform actionId. User interaction is
+// not allowed, so that the daemon does not wait for an authentication agent.
+bool isAuthorized(const QDBusMessage &message, const QString &actionId)
+{
+    auto *authority = PolkitQt1::Authority::instance();
+    const auto result = authority->checkAuthorizationSync(actionId, PolkitQt1::SystemBusNameSubject(message.service()), PolkitQt1::Authority::None);
+
+    if (authority->hasError()) {
+        qWarning() << "Polkit authorization check for" << actionId << "failed:" << authority->errorDetails();
+        // Further checks are refused until the error is cleared
+        authority->clearError();
+        return false;
+    }
+
+    return result == PolkitQt1::Authority::Yes;
+}
+}
 
 namespace PLASMALOGIN
 {
@@ -126,6 +151,16 @@ const QString &DisplayManagerSeat::Path() const
 
 void DisplayManagerSeat::SwitchToGreeter()
 {
+    // Only D-Bus callers can be checked, refuse anything else
+    if (!calledFromDBus()) {
+        return;
+    }
+
+    if (!isAuthorized(message(), QStringLiteral("org.kde.plasmalogin.switch-to-greeter"))) {
+        sendErrorReply(QDBusError::AccessDenied, QStringLiteral("Not authorized to switch to the greeter"));
+        return;
+    }
+
     daemonApp->seatManager()->switchToGreeter(m_name);
 }
 
