@@ -62,7 +62,9 @@ DisplayManager::DisplayManager(QObject *parent)
 
     // register object
     QDBusConnection connection = QDBusConnection::systemBus();
-    connection.registerService(DISPLAYMANAGER_SERVICE);
+    if (!connection.registerService(DISPLAYMANAGER_SERVICE)) {
+        qWarning() << "Failed to register" << DISPLAYMANAGER_SERVICE << "- another display manager may be running";
+    }
     connection.registerObject(DISPLAYMANAGER_PATH, this);
 }
 
