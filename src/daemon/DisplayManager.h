@@ -25,7 +25,6 @@
 namespace PLASMALOGIN
 {
 class DisplayManagerSeat;
-class DisplayManagerSession;
 
 typedef QDBusObjectPath ObjectPath;
 typedef QList<QDBusObjectPath> ObjectPathList;
@@ -51,8 +50,6 @@ public:
 public slots:
     void AddSeat(const QString &name);
     void RemoveSeat(const QString &name);
-    void AddSession(const QString &name, const QString &seat, const QString &user);
-    void RemoveSession(const QString &name);
 
 signals:
     void SeatAdded(ObjectPath seat);
@@ -62,7 +59,6 @@ signals:
 
 private:
     QList<DisplayManagerSeat *> m_seats;
-    QList<DisplayManagerSession *> m_sessions;
 };
 
 /***************************************************************************
@@ -82,9 +78,6 @@ public:
     const QString &Path() const;
 
     void SwitchToGreeter();
-    void SwitchToGuest(const QString &session);
-    void SwitchToUser(const QString &user, const QString &session);
-    void Lock();
 
     bool CanSwitch()
     {
@@ -99,34 +92,6 @@ public:
 private:
     QString m_name;
     QString m_path;
-};
-
-/***************************************************************************
- * org.freedesktop.DisplayManager.Session
- **************************************************************************/
-class DisplayManagerSession : public QObject
-{
-    Q_OBJECT
-    Q_DISABLE_COPY(DisplayManagerSession)
-    Q_PROPERTY(QDBusObjectPath Seat READ SeatPath)
-    Q_PROPERTY(QString UserName READ User)
-public:
-    DisplayManagerSession(const QString &name, const QString &seat, const QString &user, QObject *parent = 0);
-
-    const QString &Name() const;
-    const QString &Path() const;
-    const QString &Seat() const;
-    const QString &User() const;
-
-    void Lock();
-
-    ObjectPath SeatPath() const;
-
-private:
-    QString m_name;
-    QString m_path;
-    QString m_seat;
-    QString m_user;
 };
 }
 

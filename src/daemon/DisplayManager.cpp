@@ -21,7 +21,6 @@
 
 #include "displaymanageradaptor.h"
 #include "seatadaptor.h"
-#include "sessionadaptor.h"
 
 const QString DISPLAYMANAGER_SERVICE = QStringLiteral("org.freedesktop.DisplayManager");
 const QString DISPLAYMANAGER_PATH = QStringLiteral("/org/freedesktop/DisplayManager");
@@ -63,17 +62,10 @@ ObjectPathList DisplayManager::Seats() const
     return seats;
 }
 
-ObjectPathList DisplayManager::Sessions(DisplayManagerSeat *seat) const
+ObjectPathList DisplayManager::Sessions([[maybe_unused]] DisplayManagerSeat *seat) const
 {
-    ObjectPathList sessions;
-
-    for (DisplayManagerSession *session : m_sessions) {
-        if (seat == nullptr || seat->Name() == session->Seat()) {
-            sessions << ObjectPath(session->Path());
-        }
-    }
-
-    return sessions;
+    // No Session objects are registered on the bus, so there is nothing to list.
+    return {};
 }
 
 void DisplayManager::AddSeat(const QString &name)
@@ -108,38 +100,6 @@ void DisplayManager::RemoveSeat(const QString &name)
     }
 }
 
-void DisplayManager::AddSession(const QString &name, const QString &seat, const QString &user)
-{
-    // create session object
-    DisplayManagerSession *session = new DisplayManagerSession(name, seat, user, this);
-
-    // add to the list
-    m_sessions << session;
-
-    // emit signal
-    emit SessionAdded(ObjectPath(session->Path()));
-}
-
-void DisplayManager::RemoveSession(const QString &name)
-{
-    // find session
-    for (DisplayManagerSession *session : m_sessions) {
-        if (session->Name() == name) {
-            // remove from list
-            m_sessions.removeAll(session);
-
-            // get object path
-            ObjectPath path = ObjectPath(session->Path());
-
-            // delete session
-            session->deleteLater();
-
-            // emit signal
-            emit SessionRemoved(path);
-        }
-    }
-}
-
 DisplayManagerSeat::DisplayManagerSeat(const QString &name, QObject *parent)
     : QObject(parent)
     , m_name(name)
@@ -169,70 +129,9 @@ void DisplayManagerSeat::SwitchToGreeter()
     daemonApp->seatManager()->switchToGreeter(m_name);
 }
 
-void DisplayManagerSeat::SwitchToGuest(const QString & /*session*/)
-{
-    // TODO: IMPLEMENT
-}
-
-void DisplayManagerSeat::SwitchToUser(const QString & /*user*/, const QString & /*session*/)
-{
-    // TODO: IMPLEMENT
-}
-
-void DisplayManagerSeat::Lock()
-{
-    // TODO: IMPLEMENT
-}
-
 ObjectPathList DisplayManagerSeat::Sessions()
 {
     return daemonApp->displayManager()->Sessions(this);
-}
-
-DisplayManagerSession::DisplayManagerSession(const QString &name, const QString &seat, const QString &user, QObject *parent)
-    : QObject(parent)
-    , m_name(name)
-    , m_path(DISPLAYMANAGER_SESSION_PATH + name.mid(7))
-    , m_seat(seat)
-    , m_user(user)
-{
-    // create adaptor
-    new SessionAdaptor(this);
-
-    // register object
-    QDBusConnection connection = QDBusConnection::systemBus();
-    connection.registerService(DISPLAYMANAGER_SERVICE);
-    connection.registerObject(m_path, this);
-}
-
-const QString &DisplayManagerSession::Name() const
-{
-    return m_name;
-}
-
-const QString &DisplayManagerSession::Path() const
-{
-    return m_path;
-}
-
-const QString &DisplayManagerSession::Seat() const
-{
-    return m_seat;
-}
-
-void DisplayManagerSession::Lock()
-{
-    // TODO: IMPLEMENT
-}
-
-ObjectPath DisplayManagerSession::SeatPath() const
-{
-    return ObjectPath(DISPLAYMANAGER_SEAT_PATH + m_seat.mid(4));
-}
-
-const QString &DisplayManagerSession::User() const
-{
-    return m_user;
 }
 }
 
