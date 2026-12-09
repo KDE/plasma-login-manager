@@ -5,20 +5,21 @@
 # SPDX-FileCopyrightText: 2026 SPDX-FileCopyrightText :
 # SPDX-FileCopyrightText: 2026 SPDX-FileCopyrightText :
 # SPDX-FileCopyrightText: 2026 Λευτέρης Τ. <tripoleft@protonmail.com>
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-10-28 14:35+0200\n"
-"Last-Translator: Λευτέρης Τ. <tripoleft@protonmail.com>\n"
-"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-08 10:53+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: kcm.cpp:83
 msgid ""
@@ -97,14 +98,7 @@ msgstr ""
 "τις ακόλουθες ρυθμίσεις του Plasma:"
 
 #: ui/main.qml:66
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<para><list><item>Language and locale settings</item><item>Keyboard "
-#| "layouts</item><item>Screen arrangement, scale, and orientation settings</"
-#| "item><item>NumLock preference</item><item>Font and font rendering "
-#| "settings</item><item>Color scheme</item><item>Cursor theme and size</"
-#| "item><item>Plasma theme</item></list></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<para><list><item>Language and locale settings</item><item>Keyboard layouts</"
@@ -116,10 +110,11 @@ msgid ""
 msgstr ""
 "<para><list><item>Ρυθμίσεις γλώσσας και περιοχής</item><item>Διατάξεις "
 "πληκτρολογίου</item><item>Ρυθμίσεις διάταξης οθόνης, κλίμακας και "
-"προσανατολισμού</item><item>Προτίμηση NumLock</item><item>Ρυθμίσεις "
-"γραμματοσειράς και απεικόνισής της</item><item>Χρωματική παλέτα</"
-"item><item>Θέμα και μέγεθος δρομέα</item><item> Θέμα Plasma</item></list></"
-"para>"
+"προσανατολισμού</item><item>Ρυθμίσεις νυχτερινού φωτισμού και κατά "
+"προσέγγιση τοποθεσία για τον προγραμματισμό του</item><item>Προτίμηση "
+"NumLock</item><item>Ρυθμίσεις γραμματοσειράς και απεικόνισής της</"
+"item><item>Χρωματική παλέτα</item><item>Θέμα και μέγεθος δρομέα</item><item> "
+"Θέμα Plasma</item></list></para>"
 
 #: ui/main.qml:67
 #, kde-format
