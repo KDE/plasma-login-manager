@@ -191,13 +191,7 @@ msgid "Select a session for automatic log in"
 msgstr ""
 
 #: ui/main.qml:195
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Auto-login does not support unlocking your KDE Wallet automatically, so "
-#| "it will ask you to unlock it every time you log in.    <nl/><nl/>    To "
-#| "avoid this, you can change the wallet to have a blank password. Note that "
-#| "this is insecure and should only be done in a trusted environment."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Auto-login does not support unlocking your KDE Wallet automatically, so it "
@@ -205,16 +199,15 @@ msgid ""
 "can change the wallet to have a blank password. Note that this is insecure "
 "and should only be done in a trusted environment."
 msgstr ""
-"Automātiskā ierakstīšanās neatbalsta automātisku KDE maciņa atslēgšanu, "
-"tāpēc pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.    <nl/><nl/"
-">    Lai no tā izvairītos varat nomainīt maciņa paroli uz tukšu paroli, "
-"tomēr ņemiet vērā, ka šāda rīcība nav droša, tāpēc tā drīkst darīt tikai "
-"drošā vidē."
+"Automātiskā ierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
+"pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
+"tā izvairītos, varat nomainīt maka paroli uz tukšu paroli, tomēr ņemiet "
+"vērā, ka šāda rīcība nav droša, tāpēc to drīkst darīt tikai drošā vidē."
 
 #: ui/main.qml:200
 #, kde-format
 msgid "Open KDE Wallet Settings"
-msgstr "Atvērt KDE maciņa iestatījumus"
+msgstr "Atvērt KDE maka iestatījumus"
 
 #: ui/main.qml:210
 #, kde-format
