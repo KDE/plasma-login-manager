@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-10-06 10:30+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -92,14 +92,7 @@ msgstr ""
 "Плазме:"
 
 #: ui/main.qml:66
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<para><list><item>Language and locale settings</item><item>Keyboard "
-#| "layouts</item><item>Screen arrangement, scale, and orientation settings</"
-#| "item><item>NumLock preference</item><item>Font and font rendering "
-#| "settings</item><item>Color scheme</item><item>Cursor theme and size</"
-#| "item><item>Plasma theme</item></list></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<para><list><item>Language and locale settings</item><item>Keyboard layouts</"
@@ -111,9 +104,10 @@ msgid ""
 msgstr ""
 "<para><list><item>Поставке језика и локалитета</item><item>Распореди "
 "тастатуре</item><item>Поставке распореда, скалирања и оријентације екрана</"
-"item><item>Поставка тастера NumLock</item><item>Поставке фонта и рендеровања "
-"фонтова</item><item>Шема боја</item><item>Тема и величина показивача</"
-"item><item>Тема Плазме</item></list></para>"
+"item><item>Поставке ноћног светла и приближна локација која се користи за "
+"његов распоред</item><item>Поставка тастера NumLock</item><item>Поставке "
+"фонта и рендеровања фонтова</item><item>Шема боја</item><item>Тема и "
+"величина показивача</item><item>Тема Плазме</item></list></para>"
 
 #: ui/main.qml:67
 #, kde-format
