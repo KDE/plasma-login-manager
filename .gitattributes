@@ -13,5 +13,4 @@
 
 *~         export-ignore
 .kdev4     export-ignore
-*build*    export-ignore
 *.user     export-ignore
