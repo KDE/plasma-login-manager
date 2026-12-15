@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-login-manager package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-08-16 22:00+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -62,13 +63,13 @@ msgstr "Rādīt pulksteni"
 #: ui/Appearance.qml:54
 #, kde-format
 msgid "Wallpaper type:"
-msgstr "Tapetes veids:"
+msgstr "Fona attēla veids:"
 
 #: ui/main.qml:28
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply Plasma Settings…"
-msgstr "Pielietot „Plasma“ iestatījumus…"
+msgstr "Lietot „Plasma“ iestatījumus…"
 
 #: ui/main.qml:33
 #, kde-format
@@ -80,7 +81,7 @@ msgstr "Pielāgot izskatu…"
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Plasma Settings"
-msgstr "Pielietot „Plasma“ iestatījumus"
+msgstr "Lietot „Plasma“ iestatījumus"
 
 #: ui/main.qml:65
 #, kde-format
@@ -92,14 +93,7 @@ msgstr ""
 "pielāgojumus šādiem „Plasma“ iestatījumiem:"
 
 #: ui/main.qml:66
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<para><list><item>Language and locale settings</item><item>Keyboard "
-#| "layouts</item><item>Screen arrangement, scale, and orientation settings</"
-#| "item><item>NumLock preference</item><item>Font and font rendering "
-#| "settings</item><item>Color scheme</item><item>Cursor theme and size</"
-#| "item><item>Plasma theme</item></list></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<para><list><item>Language and locale settings</item><item>Keyboard layouts</"
@@ -111,9 +105,11 @@ msgid ""
 msgstr ""
 "<para><list><item>Valodas un lokāles iestatījumi</item><item>Tastatūras "
 "izkārtojumi</item><item>Ekrānu izkārtojuma, mēroga un orientācijas "
-"iestatījumi</item><item>„NumLock“ iestatījumi</item><item>Fontu un fontu "
-"atveidošanas iestatījumi</item><item>Krāsu shēma</item><item>Kursora motīvs "
-"un izmērs</item><item>„Plasma“ motīvs</item></list></para>"
+"iestatījumi</item><item>Nakts gaismas iestatījumi un aptuvenā atrašanās "
+"vieta, ko izmanto tās grafikam</item><item>„NumLock“ iestatījumi</"
+"item><item>Fontu un fontu atveidošanas iestatījumi</item><item>Krāsu shēma</"
+"item><item>Kursora motīvs un izmērs</item><item>„Plasma“ motīvs</item></"
+"list></para>"
 
 #: ui/main.qml:67
 #, kde-format
@@ -128,7 +124,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: ui/main.qml:76
 #, kde-format
@@ -143,20 +139,14 @@ msgid "Auto-login"
 msgstr "Automātiskā ierakstīšanās"
 
 #: ui/main.qml:89
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt ""
 "part of a sentence: 'Automatically log in [as user: foo / with session: bar]'"
 msgid "Automatically log in:"
 msgstr "Automātiski ierakstīties:"
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox, the following combobox selects the user to log in "
-#| "automatically"
-#| msgid "as user:"
+#, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: '[Automatically log in] as user: [foo / "
 "with session: bar]'"
@@ -166,19 +156,15 @@ msgstr "kā lietotājam:"
 #: ui/main.qml:127
 #, kde-format
 msgid "Automatically log in with a specific user and session"
-msgstr ""
+msgstr "Automātiski ierakstīties ar noteiktu lietotāju un sesiju"
 
 #: ui/main.qml:149
 #, kde-format
 msgid "Select a user for automatic log in"
-msgstr ""
+msgstr "Izvēlieties lietotāju, ar kuru ierakstīties automātiski"
 
 #: ui/main.qml:161
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox, the following combobox selects the session that is "
-#| "started automatically"
-#| msgid "with session:"
+#, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: '[Automatically log in as user: foo / ] "
 "with session: [bar]'"
@@ -188,7 +174,7 @@ msgstr "ar sesiju:"
 #: ui/main.qml:183
 #, kde-format
 msgid "Select a session for automatic log in"
-msgstr ""
+msgstr "Izvēlieties sesiju, ar kuru ierakstīties automātiski"
 
 #: ui/main.qml:195
 #, kde-kuit-format
@@ -222,11 +208,9 @@ msgid "Defaults"
 msgstr "Noklusējumi"
 
 #: ui/main.qml:227
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Default user:"
+#, kde-format
 msgid "Default user:"
-msgstr "Lietotājs pēc noklusējuma:"
+msgstr "Noklusējuma lietotājs:"
 
 #: ui/main.qml:235
 #, kde-format
@@ -237,12 +221,10 @@ msgstr "Pēdējās ierakstīšanās lietotājs"
 #: ui/main.qml:295
 #, kde-format
 msgid "Select the default user to be shown at the login screen"
-msgstr ""
+msgstr "Izvēlieties noklusējuma lietotāju, ko rādīt ierakstīšanās ekrānā"
 
 #: ui/main.qml:303
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Default session:"
+#, kde-format
 msgid "Default session:"
 msgstr "Noklusējuma sesija:"
 
@@ -255,4 +237,4 @@ msgstr "Pēdējā ierakstīšanās sesija"
 #: ui/main.qml:369
 #, kde-format
 msgid "Select the default session to be shown at the login screen"
-msgstr ""
+msgstr "Izvēlieties noklusējuma sesiju, ko rādīt ierakstīšanās ekrānā"
