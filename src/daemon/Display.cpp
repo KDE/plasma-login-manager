@@ -336,6 +336,10 @@ bool Display::startAuth(const QString &user, const QString &password, const Sess
                     .properties(QStringList{
                                     u"User="_s + user,
                                     u"PAMName="_s + pamName,
+                                    // Load from credstore if available (e.g. the user supplied it out of band).
+                                    // The supplied credential must be suffixed with `.USERNAME` but will be loaded into the base credential name.
+                                    u"LoadCredential=%1:%1.%2"_s.arg(credentialName, user),
+                                    // Otherwise here is our encrypted credential from the interactive login
                                     u"SetCredential=%1:%2"_s.arg(credentialName, QString::fromUtf8(credential)),
 
                                     // TTY Configuration
