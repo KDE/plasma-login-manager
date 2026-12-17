@@ -158,6 +158,9 @@ void Display::startSocketServerAndGreeter()
             qWarning() << "Failed to change owner of the socket";
             return;
         }
+    } else {
+        qFatal() << "Failed to find user 'plasmalogin'";
+        _exit(EXIT_FAILURE);
     }
 
     m_greeter->setSocket(m_socketServer->socketAddress());
