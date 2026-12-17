@@ -481,6 +481,8 @@ int main(int argc, char **argv)
         return 1;
     };
 
+    resetSystemdFailedUnits();
+
     {
         auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.systemd1"),
                                                   QStringLiteral("/org/freedesktop/systemd1"),
