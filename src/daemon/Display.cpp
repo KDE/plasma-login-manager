@@ -217,22 +217,6 @@ bool Display::startAuth(const QString &user, const QString &password, const Sess
 
     m_passPhrase = password;
 
-    m_reuseSessionId = seat()->reusableSessionId(user);
-
-    if (!m_reuseSessionId.isNull()) {
-        // for a different user, the reused session details can also be different
-        m_sessionName.clear();
-        m_sessionTerminalId = {};
-
-        qDebug() << "Trying to reuse existing session for user" << user;
-        m_auth->setUser(user);
-        m_auth->setSession({});
-        m_auth->start();
-        return true;
-    }
-
-    qDebug() << "No reusable session found for user" << user;
-
     // sanity check for new session
     if (!session.isValid()) {
         qCritical() << "Invalid session" << session.fileName();
@@ -246,6 +230,13 @@ bool Display::startAuth(const QString &user, const QString &password, const Sess
     if (session.exec().isEmpty()) {
         qCritical() << "Failed to find command for session" << session.fileName();
         return false;
+    }
+
+    m_reuseSessionId = seat()->reusableSessionId(user);
+    if (m_reuseSessionId.isNull()) {
+        qDebug() << "No reusable session found for user" << user;
+    } else {
+        qDebug() << "Likely going to reuse session" << m_reuseSessionId << "for user" << user;
     }
 
     // save session desktop file name, we'll use it to set the
@@ -372,6 +363,8 @@ bool Display::startAuth(const QString &user, const QString &password, const Sess
     m_auth->setSession(session.exec());
     m_auth->insertEnvironment(env);
 
+    // Be mindful of the complexity of control flows here. Ultimately slotAuthenticationFinished gets called and it may tap into m_auth, m_session, the
+    // seat, or nothing. To not preempt that decision we try to always set up everything as though it will be used later.
     if (m_autologinSession.isValid()) {
         QMetaObject::invokeMethod(
             this,
