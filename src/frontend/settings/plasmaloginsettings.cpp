@@ -36,6 +36,7 @@ static void addDirectoryToConfig(KSharedConfig::Ptr config, const QDir &dir)
 
 PlasmaLoginSettings &PlasmaLoginSettings::getInstance()
 {
+    // NOTE If you change this, make sure to adjust the "-c" arguments of plasma-login-wallpaper.service!
     auto config = KSharedConfig::openConfig(QStringLiteral(PLASMALOGIN_CONFIG_FILE), KConfig::NoGlobals);
 
     QDir plasmaLoginSystemConfigDir(QStringLiteral(PLASMALOGIN_CONFIG_DIR));

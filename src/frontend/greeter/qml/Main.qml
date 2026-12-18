@@ -8,6 +8,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls as QQC2
+import QtQuick.Window
 import Qt5Compat.GraphicalEffects
 
 import org.kde.kirigami as Kirigami
@@ -16,6 +17,7 @@ import org.kde.breeze.components as BreezeComponents
 import org.kde.plasma.private.keyboardindicator as KeyboardIndicator
 import org.kde.plasma.workspace.keyboardlayout as Keyboards
 import org.kde.plasma.workspace.loginlockscreen as LoginLockScreen
+import org.kde.plasma.workspace.components as WorkspaceComponents
 
 import org.kde.plasma.login as PlasmaLogin
 
@@ -34,6 +36,14 @@ Item {
 
     LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
+
+    WorkspaceComponents.BackdropWindow {
+        screenName: root.Screen.name
+        color: Qt.alpha(Kirigami.Theme.backgroundColor, 0.6)
+        layer: WorkspaceComponents.BackdropWindow.Layer.Bottom
+        blurEnabled: loginScreenRoot.uiVisible
+        visible: loginScreenRoot.uiVisible
+    }
 
     KeyboardIndicator.KeyState {
         id: capsLockState
