@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-login-manager package.
 #
 # SPDX-FileCopyrightText: 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 01:09+0000\n"
-"PO-Revision-Date: 2026-01-16 19:55+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -62,6 +63,11 @@ msgid ""
 "\n"
 "You can get additional support from your distribution."
 msgstr ""
+"„Plasma Login“ neizdevās palaist.\n"
+"Tas parasti norāda uz nopietnu problēmu jūsu sistēmā.\n"
+"Varat mēģināt pārstartēt, nospiežot barošanas pogu, lai izslēgtu datoru.\n"
+"\n"
+"Papildu atbalstu varat saņemt no savas distribūcijas."
 
 #: /home/scripty/prod/git-unstable-kf6/plasma-login-manager/tmp_po/../src/failure/src/main.rs:37
 msgid ""
@@ -71,6 +77,11 @@ msgid ""
 "\n"
 "Get additional support at: {support_url}"
 msgstr ""
+"„Plasma Login“ neizdevās palaist.\n"
+"Tas parasti norāda uz nopietnu problēmu jūsu sistēmā.\n"
+"Varat mēģināt pārstartēt, nospiežot barošanas pogu, lai izslēgtu datoru.\n"
+"\n"
+"Papildu atbalsts pieejams: {support_url}"
 
 #: qml/KeyboardButton.qml:15
 #, kde-format
@@ -91,7 +102,7 @@ msgstr "Parole"
 #: qml/Login.qml:146 qml/Login.qml:152
 #, kde-format
 msgid "Log In"
-msgstr "Ierakstīties"
+msgstr "Pieteikties"
 
 #: qml/Main.qml:176 qml/Main.qml:300
 #, kde-format
@@ -139,7 +150,7 @@ msgstr "Uzskaitīt lietotājus"
 #: qml/Main.qml:391
 #, kde-format
 msgid "Login Failed"
-msgstr "Ierakstīšanās neizdevās"
+msgstr "Pieteikšanās neizdevās"
 
 #: qml/SessionButton.qml:23
 #, kde-format
