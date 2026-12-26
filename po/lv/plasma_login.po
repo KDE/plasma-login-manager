@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 01:09+0000\n"
-"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ../settings/models/sessionmodel.cpp:78
 #, kde-format
@@ -102,7 +102,7 @@ msgstr "Parole"
 #: qml/Login.qml:146 qml/Login.qml:152
 #, kde-format
 msgid "Log In"
-msgstr "Pieteikties"
+msgstr "Pierakstīties"
 
 #: qml/Main.qml:176 qml/Main.qml:300
 #, kde-format
@@ -150,7 +150,7 @@ msgstr "Uzskaitīt lietotājus"
 #: qml/Main.qml:391
 #, kde-format
 msgid "Login Failed"
-msgstr "Pieteikšanās neizdevās"
+msgstr "Pierakstīšanās neizdevās"
 
 #: qml/SessionButton.qml:23
 #, kde-format

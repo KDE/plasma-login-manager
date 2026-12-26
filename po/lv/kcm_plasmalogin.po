@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 15:37+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:83
 msgid ""
@@ -26,7 +26,7 @@ msgstr "Neizdodas saglabāt iestatījumus, jo neizdevās izveidot pagaidu mapi."
 
 #: kcm.cpp:144
 msgid "Unable to save settings because the config could not be opened."
-msgstr "Neizdevās saglabāt iestatījumus, jo nevarēja atvērt konfigurāciju."
+msgstr "Neizdodas saglabāt iestatījumus, jo neizdevās atvērt konfigurāciju."
 
 #: kcm.cpp:219
 msgid ""
@@ -89,8 +89,8 @@ msgid ""
 "This will make the Plasma login screen reflect your customizations to the "
 "following Plasma settings:"
 msgstr ""
-"Šis iestatījums liks „Plasma“ ierakstīšanas ekrānam atspoguļot jūsu veiktos "
-"pielāgojumus šādiem „Plasma“ iestatījumiem:"
+"Tādējādi „Plasma“ pierakstīšanās ekrāns atspoguļos jūsu pielāgojumus šiem "
+"„Plasma“ iestatījumiem:"
 
 #: ui/main.qml:66
 #, kde-kuit-format
@@ -118,7 +118,7 @@ msgid ""
 "reflected on the Plasma login screen."
 msgstr ""
 "Ievērojiet, ka, lai motīvu un fontu datnes būtu izmantojamas „Plasma“ "
-"ierakstīšanās ekrānā, tām jābūt instalētām globāli."
+"pierakstīšanās ekrānā, tām jābūt instalētām globāli."
 
 #: ui/main.qml:71
 #, kde-format
@@ -136,14 +136,14 @@ msgstr "Atiestatīt uz noklusējumiem"
 #, kde-format
 msgctxt "@title:group"
 msgid "Auto-login"
-msgstr "Automātiskā ierakstīšanās"
+msgstr "Automātiskā pierakstīšanās"
 
 #: ui/main.qml:89
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Automatically log in [as user: foo / with session: bar]'"
 msgid "Automatically log in:"
-msgstr "Automātiski ierakstīties:"
+msgstr "Automātiski pierakstīties:"
 
 #: ui/main.qml:103
 #, kde-format
@@ -151,17 +151,17 @@ msgctxt ""
 "@label:listbox part of a sentence: '[Automatically log in] as user: [foo / "
 "with session: bar]'"
 msgid "as user:"
-msgstr "kā lietotājam:"
+msgstr "kā lietotājs:"
 
 #: ui/main.qml:127
 #, kde-format
 msgid "Automatically log in with a specific user and session"
-msgstr "Automātiski ierakstīties ar noteiktu lietotāju un sesiju"
+msgstr "Automātiski pierakstīties ar noteiktu lietotāju un sesiju"
 
 #: ui/main.qml:149
 #, kde-format
 msgid "Select a user for automatic log in"
-msgstr "Izvēlieties lietotāju, ar kuru ierakstīties automātiski"
+msgstr "Izvēlieties lietotāju, ar kuru pierakstīties automātiski"
 
 #: ui/main.qml:161
 #, kde-format
@@ -174,7 +174,7 @@ msgstr "ar sesiju:"
 #: ui/main.qml:183
 #, kde-format
 msgid "Select a session for automatic log in"
-msgstr "Izvēlieties sesiju, ar kuru ierakstīties automātiski"
+msgstr "Izvēlieties sesiju, ar kuru pierakstīties automātiski"
 
 #: ui/main.qml:195
 #, kde-kuit-format
@@ -185,8 +185,8 @@ msgid ""
 "can change the wallet to have a blank password. Note that this is insecure "
 "and should only be done in a trusted environment."
 msgstr ""
-"Automātiskā ierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
-"pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
+"Automātiskā pierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
+"pēc pierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
 "tā izvairītos, varat nomainīt maka paroli uz tukšu paroli, tomēr ņemiet "
 "vērā, ka šāda rīcība nav droša, tāpēc to drīkst darīt tikai drošā vidē."
 
@@ -199,7 +199,7 @@ msgstr "Atvērt KDE maka iestatījumus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
-msgstr "Pēc izrakstīšanās nekavējoties ierakstīties no jauna"
+msgstr "Pēc izrakstīšanās nekavējoties pierakstīties no jauna"
 
 #: ui/main.qml:224
 #, kde-format
@@ -216,12 +216,12 @@ msgstr "Noklusējuma lietotājs:"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Last logged-in user"
-msgstr "Pēdējās ierakstīšanās lietotājs"
+msgstr "Pēdējais pierakstījies lietotājs"
 
 #: ui/main.qml:295
 #, kde-format
 msgid "Select the default user to be shown at the login screen"
-msgstr "Izvēlieties noklusējuma lietotāju, ko rādīt ierakstīšanās ekrānā"
+msgstr "Izvēlieties noklusējuma lietotāju, ko rādīt pierakstīšanās ekrānā"
 
 #: ui/main.qml:303
 #, kde-format
@@ -232,9 +232,9 @@ msgstr "Noklusējuma sesija:"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Last logged-in session"
-msgstr "Pēdējā ierakstīšanās sesija"
+msgstr "Pēdējās pierakstīšanās sesija"
 
 #: ui/main.qml:369
 #, kde-format
 msgid "Select the default session to be shown at the login screen"
-msgstr "Izvēlieties noklusējuma sesiju, ko rādīt ierakstīšanās ekrānā"
+msgstr "Izvēlieties noklusējuma sesiju, ko rādīt pierakstīšanās ekrānā"
