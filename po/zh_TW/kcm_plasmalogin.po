@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 15:37+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-12-02 19:15+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -42,26 +42,34 @@ msgstr ""
 "無法重設 Plasma 設定，因為 'plasmalogin' 使用者不存在。請確定您的 Plasma 登入"
 "畫面的安裝。"
 
-#: ui/Appearance.qml:25
-#, kde-format
-msgctxt "@title"
+#: ui/Appearance.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Appearance"
+msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "外觀"
 
-#: ui/Appearance.qml:37
-#, kde-format
-msgid "Clock"
-msgstr "時鐘"
-
-#: ui/Appearance.qml:38
-#, kde-format
-msgid "Show clock"
-msgstr "顯示時鐘"
-
-#: ui/Appearance.qml:54
-#, kde-format
+#: ui/Appearance.qml:36
+#, fuzzy, kde-format
+#| msgid "Wallpaper type:"
+msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "桌布類型："
+
+#: ui/Appearance.qml:96
+#, fuzzy, kde-format
+#| msgid "Clock"
+msgctxt "@option:check prefix, completes … Show clock"
+msgid "Clock:"
+msgstr "時鐘"
+
+#: ui/Appearance.qml:98
+#, fuzzy, kde-format
+#| msgid "Show clock"
+msgctxt "@option:check, completes Clock:"
+msgid "Show clock"
+msgstr "顯示時鐘"
 
 #: ui/main.qml:28
 #, kde-format

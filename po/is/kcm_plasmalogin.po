@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 15:37+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-11-25 17:37+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -44,26 +44,34 @@ msgstr ""
 "Tókst ekki að endurstilla stillingar Plasma þar sem notandinn 'plasmalogin' "
 "er ekki til. Athugaðu uppsetninguna þína á Plasma Login."
 
-#: ui/Appearance.qml:25
-#, kde-format
-msgctxt "@title"
+#: ui/Appearance.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Appearance"
+msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Útlit"
 
-#: ui/Appearance.qml:37
-#, kde-format
-msgid "Clock"
-msgstr "Klukka"
-
-#: ui/Appearance.qml:38
-#, kde-format
-msgid "Show clock"
-msgstr "Sýna &klukku"
-
-#: ui/Appearance.qml:54
-#, kde-format
+#: ui/Appearance.qml:36
+#, fuzzy, kde-format
+#| msgid "Wallpaper type:"
+msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Tegund bakgrunnsmyndar:"
+
+#: ui/Appearance.qml:96
+#, fuzzy, kde-format
+#| msgid "Clock"
+msgctxt "@option:check prefix, completes … Show clock"
+msgid "Clock:"
+msgstr "Klukka"
+
+#: ui/Appearance.qml:98
+#, fuzzy, kde-format
+#| msgid "Show clock"
+msgctxt "@option:check, completes Clock:"
+msgid "Show clock"
+msgstr "Sýna &klukku"
 
 #: ui/main.qml:28
 #, kde-format

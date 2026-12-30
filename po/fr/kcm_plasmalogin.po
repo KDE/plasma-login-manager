@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 15:37+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-11-27 11:09+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -45,26 +45,34 @@ msgstr ""
 "« plasmalogin » n'existe pas. Veuillez vérifier votre installation de "
 "« Plasma Login »."
 
-#: ui/Appearance.qml:25
-#, kde-format
-msgctxt "@title"
+#: ui/Appearance.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Appearance"
+msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Aspect"
 
-#: ui/Appearance.qml:37
-#, kde-format
-msgid "Clock"
-msgstr "Horloge"
-
-#: ui/Appearance.qml:38
-#, kde-format
-msgid "Show clock"
-msgstr "Afficher l'horloge"
-
-#: ui/Appearance.qml:54
-#, kde-format
+#: ui/Appearance.qml:36
+#, fuzzy, kde-format
+#| msgid "Wallpaper type:"
+msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Type de fond d'écran :"
+
+#: ui/Appearance.qml:96
+#, fuzzy, kde-format
+#| msgid "Clock"
+msgctxt "@option:check prefix, completes … Show clock"
+msgid "Clock:"
+msgstr "Horloge"
+
+#: ui/Appearance.qml:98
+#, fuzzy, kde-format
+#| msgid "Show clock"
+msgctxt "@option:check, completes Clock:"
+msgid "Show clock"
+msgstr "Afficher l'horloge"
 
 #: ui/main.qml:28
 #, kde-format

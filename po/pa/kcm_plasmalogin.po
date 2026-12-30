@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 15:37+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-10-12 20:15-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
@@ -38,26 +38,34 @@ msgid ""
 "exist. Please check your Plasma Login install."
 msgstr ""
 
-#: ui/Appearance.qml:25
-#, kde-format
-msgctxt "@title"
+#: ui/Appearance.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Appearance"
+msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "ਦਿੱਖ"
 
-#: ui/Appearance.qml:37
-#, kde-format
-msgid "Clock"
-msgstr "ਘੜੀ"
-
-#: ui/Appearance.qml:38
-#, kde-format
-msgid "Show clock"
-msgstr "ਘੜੀ ਨੂੰ ਵੇਖਾਓ"
-
-#: ui/Appearance.qml:54
-#, kde-format
+#: ui/Appearance.qml:36
+#, fuzzy, kde-format
+#| msgid "Wallpaper type:"
+msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "ਵਾਲਪੇਪਰ ਕਿਸਮ:"
+
+#: ui/Appearance.qml:96
+#, fuzzy, kde-format
+#| msgid "Clock"
+msgctxt "@option:check prefix, completes … Show clock"
+msgid "Clock:"
+msgstr "ਘੜੀ"
+
+#: ui/Appearance.qml:98
+#, fuzzy, kde-format
+#| msgid "Show clock"
+msgctxt "@option:check, completes Clock:"
+msgid "Show clock"
+msgstr "ਘੜੀ ਨੂੰ ਵੇਖਾਓ"
 
 #: ui/main.qml:28
 #, kde-format
