@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_plasmalogin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-11-22 01:05+0100\n"
+"PO-Revision-Date: 2026-12-31 00:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:83
 msgid ""
@@ -51,30 +51,25 @@ msgstr ""
 "Plasma."
 
 #: ui/Appearance.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Appearance"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Aspecto visual"
 
 #: ui/Appearance.qml:36
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Tipo de fondo del escritorio:"
 
 #: ui/Appearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Clock"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show clock"
 msgid "Clock:"
-msgstr "Reloj"
+msgstr "Reloj:"
 
 #: ui/Appearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show clock"
+#, kde-format
 msgctxt "@option:check, completes Clock:"
 msgid "Show clock"
 msgstr "Mostrar el reloj"

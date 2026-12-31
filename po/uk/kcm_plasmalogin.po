@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-11-20 08:20+0200\n"
+"PO-Revision-Date: 2026-12-30 21:45+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -49,30 +49,25 @@ msgstr ""
 "компоненти Plasma Login."
 
 #: ui/Appearance.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Appearance"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Вигляд"
 
 #: ui/Appearance.qml:36
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Тип фонового зображення:"
 
 #: ui/Appearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Clock"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show clock"
 msgid "Clock:"
-msgstr "Годинник"
+msgstr "Годинник:"
 
 #: ui/Appearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show clock"
+#, kde-format
 msgctxt "@option:check, completes Clock:"
 msgid "Show clock"
 msgstr "Показувати годинник"
