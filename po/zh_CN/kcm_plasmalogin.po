@@ -44,30 +44,25 @@ msgstr ""
 "是否正确安装。"
 
 #: ui/Appearance.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Appearance"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "外观"
 
 #: ui/Appearance.qml:36
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "壁纸类型："
 
 #: ui/Appearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Clock"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show clock"
 msgid "Clock:"
-msgstr "时钟"
+msgstr ""
 
 #: ui/Appearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show clock"
+#, kde-format
 msgctxt "@option:check, completes Clock:"
 msgid "Show clock"
 msgstr "显示时钟"
