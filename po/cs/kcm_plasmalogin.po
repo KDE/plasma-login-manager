@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-11-21 00:46+0100\n"
+"PO-Revision-Date: 2026-12-30 22:40+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -46,30 +46,25 @@ msgstr ""
 "instalaci Plasma Login."
 
 #: ui/Appearance.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Appearance"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Vzhled"
 
 #: ui/Appearance.qml:36
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Typ tapety:"
 
 #: ui/Appearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Clock"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show clock"
 msgid "Clock:"
-msgstr "Hodiny"
+msgstr "Hodiny:"
 
 #: ui/Appearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show clock"
+#, kde-format
 msgctxt "@option:check, completes Clock:"
 msgid "Show clock"
 msgstr "Ukázat hodiny"

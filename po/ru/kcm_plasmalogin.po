@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-login-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-11-20 07:36+0200\n"
+"PO-Revision-Date: 2026-12-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -44,30 +44,25 @@ msgstr ""
 "Проверьте установку приложения Plasma Login."
 
 #: ui/Appearance.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Appearance"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Appearance"
 msgstr "Внешний вид"
 
 #: ui/Appearance.qml:36
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Wallpaper type:"
 msgstr "Тип обоев:"
 
 #: ui/Appearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Clock"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show clock"
 msgid "Clock:"
-msgstr "Часы"
+msgstr "Часы:"
 
 #: ui/Appearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show clock"
+#, kde-format
 msgctxt "@option:check, completes Clock:"
 msgid "Show clock"
 msgstr "Показывать часы"
